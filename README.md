@@ -66,7 +66,7 @@ pip install pandas numpy matplotlib scikit-learn jupyter
 jupyter notebook task1.ipynb
 ```
 
-## 👤 Author
+## 👤 Author :
 
 **Ammar Alsabateen** — AI & Machine Learning Engineer
 [GitHub](https://github.com/Ammarjm) · [Email](mailto:alsabateenammar@gmail.com)
